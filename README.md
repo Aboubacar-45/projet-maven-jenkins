@@ -1,0 +1,2 @@
+
+Test du declenchement automatique Jenkins.
